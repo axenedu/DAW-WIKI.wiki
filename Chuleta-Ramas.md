@@ -89,4 +89,18 @@ Es un proceso de varios pasos que requiere solucionar conflictos y avanzar hasta
 
 [Documentación Github](https://docs.github.com/es/free-pro-team@latest/github/using-git/managing-remote-repositories)
 
+## Administrar etiquetas
+
+Crear una etiqueta: 
+`git tag -a nombreTag -m "Mensaje"`
+
+Subir una etiqueta a remoto: 
+`git push --tags`
+
+Borrar una etiqueta: 
+`git tag -d nombreTag`
+
+Borrar una etiqueta de remoto: 
+`git push origin :refs/tags/nombreTag`
+
 
