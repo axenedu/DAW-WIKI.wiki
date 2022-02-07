@@ -49,6 +49,9 @@ Si tienes cambios pendientes
 ### Rama Remota
 `git push origin --delete nombrerama`
 ## Deshacer cambios
+### Revertir un único fichero
+`git checkout [commit ID] -- path/to/file`
+
 ### Revertir cambios públicos con Revert
 1. Crear rama nueva a partir de main/master
 
